@@ -1,0 +1,3 @@
+LIBRARY pal4_no_minimize
+EXPORTS
+    pal4_mod_register_v1
