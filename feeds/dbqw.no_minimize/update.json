@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "dbqw.no_minimize",
+  "version": "1.0.0",
+  "name": "仙剑奇侠传四 后台不最小化",
+  "author": "懷●尐┡蔢",
+  "description": "切换后台（Alt+Tab、点击其他窗口）时拦截原版在失去激活时调用的最小化，让游戏窗口继续留在桌面后台；同时保留手动最小化按钮与游戏原有失焦处理。",
+  "homepage": "https://github.com/K-K-KKK/pal4-no-minimize",
+  "public_key": "a5cd19a612051632ef7b7907685001351b1e4763d81c6db95bd064f43c8604b32f985ca28863f7b7caf02df05dac4974da2fad148d14dcc108c0d2853ae5806f",
+  "url": "https://github.com/K-K-KKK/pal4-no-minimize/releases/download/v1.0.0/dbqw.no_minimize-1.0.0.p4mod.zip",
+  "size": 15890,
+  "sha256": "2643cf06857833a0550be5ebb357e1fb5a34002355ca08b57c1828f0fa9fef1e",
+  "notes": "## 首个版本\n\n- 新增 `dbqw.no_minimize`：`WM_ACTIVATE(WA_INACTIVE)` 期间拦截原版 `ShowWindow(SW_SHOWMINIMIZED)`，切换后台时窗口不再最小化。\n- 保留游戏原有失焦处理与手动最小化功能。\n- 支持 PAL4 RW 1.1（`pal4_rw_11`），PAL4Plus MOD SDK v0.3.8 实测通过。"
+}
